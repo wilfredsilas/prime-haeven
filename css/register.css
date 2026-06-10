@@ -1,0 +1,40 @@
+form{
+    background-color: rgb(235, 196, 196);
+    width: 400px;
+    margin:0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+
+
+}
+
+legend{
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date & time"],
+input[type="select"]
+{
+    width: 95%;
+    height: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    padding-left: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+
+body{
+    background-image:url("../assets.html/background4.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(1, 6, 6);
+    
+}   

@@ -1,0 +1,21 @@
+h2{
+    color: rgb(99, 2, 2);
+    text-align: center;
+    background-color: rgb(241, 238, 238);
+    line-height: 100px;
+}
+
+img{
+    width: 330px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+h2:hover{
+    background-color: rgb(248, 207, 161);
+     color: rgb(48, 27, 1);
+}
+
+
+
+

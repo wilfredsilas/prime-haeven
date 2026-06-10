@@ -1,0 +1,46 @@
+h3{
+    text-align: center;
+    color:rgb(18, 10, 0);
+    text-decoration: underline;
+}
+
+#premium{
+    background-color: rgb(87, 9, 9);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#premium button{
+    background-color: rgb(255, 255, 255);
+    color: rgb(87, 9, 9);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#contact{
+    background-color: rgb(87, 9, 9);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#contact button{
+    background-color: rgb(255, 255, 255);
+    color: rgb(87, 9, 9);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
